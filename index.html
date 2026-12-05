@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shafiq Ur Rehman — Civil Engineer, AI-Augmented</title>
-<meta name="description" content="Shafiq Ur Rehman is a civil engineering student at NUTECH Islamabad from Chipurson Valley, Hunza, working on flood modeling, seismic analysis, and GLOF risk monitoring for mountain regions using AI and remote sensing.">
+<title>Shafiq Ur Rehman | Civil Engineer, Glacier and Flood Hazard Research</title>
+<meta name="description" content="Shafiq Ur Rehman is a civil engineering student at NUTECH Islamabad from Chipurson Valley, Hunza. His final year research uses remote sensing and energy-balance modeling to study Batura Glacier velocity and melt, alongside work on GLOF early warning, flood modeling, and seismic analysis.">
 <meta name="author" content="Shafiq Ur Rehman">
 <link rel="canonical" href="https://shafiq-07.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Shafiq Ur Rehman — Civil Engineer, AI-Augmented">
-<meta property="og:description" content="Civil engineering student from Chipurson Valley, Hunza — flood modeling, seismic analysis, and GLOF risk monitoring for hazard-prone mountain regions.">
+<meta property="og:title" content="Shafiq Ur Rehman | Civil Engineer, Glacier and Flood Hazard Research">
+<meta property="og:description" content="Civil engineering student from Chipurson Valley, Hunza. Research on Batura Glacier velocity and melt, GLOF early warning, and flood modeling.">
 <meta property="og:url" content="https://shafiq-07.github.io/">
 <meta property="og:image" content="https://shafiq-07.github.io/profile.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Shafiq Ur Rehman — Civil Engineer, AI-Augmented">
-<meta name="twitter:description" content="Civil engineering student from Chipurson Valley, Hunza — flood modeling, seismic analysis, and GLOF risk monitoring for hazard-prone mountain regions.">
+<meta name="twitter:title" content="Shafiq Ur Rehman | Civil Engineer, Glacier and Flood Hazard Research">
+<meta name="twitter:description" content="Civil engineering student from Chipurson Valley, Hunza. Research on Batura Glacier velocity and melt, GLOF early warning, and flood modeling.">
 <meta name="twitter:image" content="https://shafiq-07.github.io/profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,7 +45,7 @@
   .mono{ font-family:'JetBrains Mono', monospace; font-size:0.72rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--slate);}
   .wrap{ max-width:1080px; margin:0 auto; padding:0 6vw; }
 
-  /* topo bg — glowing contour lines on dark */
+  /* topo bg, glowing contour lines on dark */
   .topo-bg{ position:absolute; inset:0; width:100%; height:100%; z-index:0; pointer-events:none; }
   .topo-bg path{ fill:none; stroke:var(--ice); stroke-width:1; opacity:0.14; }
   .topo-bg path:nth-child(odd){ stroke:var(--clay); opacity:0.10; }
@@ -190,21 +190,48 @@
   }
   @media (max-width:560px){ nav ul{display:none;} section{padding:90px 0 40px;} }
   a:focus-visible, button:focus-visible{ outline:2px solid var(--ice); outline-offset:3px; }
+
+  /* research section */
+  .interest-row{ display:flex; flex-wrap:wrap; gap:8px; margin:4px 0 8px; }
+  .research-lede{ max-width:68ch; color:var(--slate); margin-bottom:10px; }
+  .research-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:20px; margin-top:30px; }
+  .r-card{ padding:26px; border:1px solid var(--line); background:var(--bg-2); }
+  .r-card .status{ display:block; color:var(--clay); margin-bottom:10px; }
+  .r-card h3{ font-size:1.08rem; margin-bottom:10px; }
+  .r-card p{ color:var(--slate); font-size:0.95rem; margin-bottom:10px; }
+  .r-card .big{ font-family:'Fraunces', serif; font-size:1.6rem; color:var(--ice); line-height:1.2; margin-bottom:8px; }
+  .callout{ margin-top:24px; padding:26px 30px; border:1px solid var(--ice); background:var(--bg-2); }
+  .callout .flabel{ color:var(--ice); margin-bottom:10px; display:block; }
+  .callout p{ color:var(--slate); margin-bottom:0; }
+  .callout em{ color:var(--fg); font-style:normal; }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Shafiq Ur Rehman",
+  "url": "https://shafiq-07.github.io/",
+  "image": "https://shafiq-07.github.io/profile.jpg",
+  "jobTitle": "Civil Engineering student and researcher",
+  "affiliation": {"@type": "CollegeOrUniversity", "name": "National University of Technology (NUTECH), Islamabad"},
+  "sameAs": ["https://www.linkedin.com/in/urshafiq", "https://github.com/shafiq-07"],
+  "knowsAbout": ["Glaciology", "Remote sensing", "GIS", "Glacial lake outburst floods", "Flood modeling", "Seismic analysis"]
+}
+</script>
 </head>
 <body>
-
 <div id="surveyLineWrap"><svg width="2" height="100%" preserveAspectRatio="none" style="position:absolute; top:0; left:0; height:100%;"><line id="surveyLine" x1="1" y1="0" x2="1" y2="100%"></line></svg></div>
 
 <nav>
   <div class="brand">S<span>·</span>R</div>
   <ul>
     <li><a href="#story">Story</a></li>
-    <li><a href="#journey">Journey</a></li>
-    <li><a href="#toolkit">Toolkit</a></li>
+    <li><a href="#research">Research</a></li>
     <li><a href="#projects">Projects</a></li>
-    <li><a href="#community">Community</a></li>
+    <li><a href="#toolkit">Toolkit</a></li>
     <li><a href="#recognition">Recognition</a></li>
+    <li><a href="#journey">Journey</a></li>
+    <li><a href="#community">Community</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -221,15 +248,14 @@
   <div class="wrap hero-grid">
     <div>
       <div>
-        <span class="coord-tag mono">36.7167° N, 74.4167° E — Chipurson Valley, Hunza</span>
-        <span class="role-tag">Not a traditional civil engineer</span>
+        <span class="coord-tag mono">36.7167° N, 74.4167° E · Chipurson Valley, Hunza</span>
+        <span class="role-tag">Master's applicant, 2027 intake</span>
       </div>
       <h1 class="name">Shafiq Ur&nbsp;Rehman</h1>
-      <p class="tagline">Civil engineer in training, shaped by a glacier-fed valley — building resilient infrastructure for mountain communities using structural analysis, hydrology, and AI-driven tools.</p>
-      <p class="subtag">// ETABS · HEC-RAS · Google Earth Engine · Python · YOLO/CV</p>
+      <p class="tagline">Civil engineering student researching glacier dynamics and glacial hazards in the Karakoram, using remote sensing, energy-balance modeling, and machine learning to protect mountain communities.</p>
+      <p class="subtag">// ITS_LIVE · COSIPY · Google Earth Engine · HEC-RAS · Python</p>
       <div class="btn-row">
-        <a href="#story" class="btn primary">Read the story</a>
-        <a href="#projects" class="btn ghost">See the work</a>
+        <a href="#research" class="btn primary">Read the research</a>
         <a href="Shafiq_Ur_Rehman_Resume.pdf" target="_blank" class="btn ghost">Download CV</a>
         <a href="https://github.com/shafiq-07" target="_blank" rel="noopener" class="btn ghost">GitHub ↗</a>
       </div>
@@ -240,7 +266,7 @@
       <img src="profile.jpg" alt="Portrait of Shafiq Ur Rehman">
       <div class="portrait-caption mono">
         <span>Islamabad, PK</span>
-        <span>Civil Eng. — NUTECH</span>
+        <span>Civil Eng. · NUTECH</span>
       </div>
     </div>
   </div>
@@ -248,20 +274,22 @@
 </header>
 
 <main>
+
+  <!-- STORY -->
   <section id="story">
     <div class="wrap">
       <div class="eyebrow mono"><span class="num">Base Camp</span><span class="rule"></span><span>Where it starts</span></div>
       <h2 class="section-title reveal">Grown at altitude, engineered with new tools.</h2>
       <div class="story-body">
         <div class="reveal">
-          <p class="lede">I grew up in Chipurson Valley — a remote, glacier-fed corner of Hunza, Gilgit-Baltistan, where the landscape is beautiful and unforgiving in equal measure.</p>
-          <p>Watching that terrain shift — floods, seismic tremors, glacial retreat — made infrastructure feel personal, not theoretical. That's why nearly every project I take on circles back to hazard-prone mountain regions, and why I don't limit myself to traditional civil engineering methods — I bring in Python, machine learning, and satellite data wherever they sharpen the answer.</p>
+          <p class="lede">I grew up in Chipurson Valley, a remote, glacier-fed corner of Hunza, Gilgit-Baltistan, where the landscape is beautiful and unforgiving in equal measure.</p>
+          <p>Watching that terrain shift through floods, seismic tremors, and glacial retreat made infrastructure feel personal, not theoretical. Nearly everything I work on circles back to hazard-prone mountain regions. I also don't limit myself to traditional civil engineering methods: I bring in Python, machine learning, and satellite data wherever they sharpen the answer.</p>
         </div>
         <div class="reveal">
-          <p>I'm currently in my seventh semester of Civil Engineering at NUTECH, Islamabad, holding a 3.82/4.00 CGPA. The Amal Academy Fellowship has sharpened how I turn discipline into organized, real community impact.</p>
+          <p>I'm in my seventh semester of Civil Engineering at NUTECH, Islamabad, with a 3.82/4.00 CGPA. I'm applying to Master's programs starting in 2027, with a focus on glacier hydrology, remote sensing, and climate hazard research.</p>
           <div class="stat-strip">
             <div><div class="stat-num">3.82</div><div class="stat-label mono">CGPA / 4.00</div></div>
-            <div><div class="stat-num">12</div><div class="stat-label mono">Yrs Scouting</div></div>
+            <div><div class="stat-num">1</div><div class="stat-label mono">Paper Accepted</div></div>
             <div><div class="stat-num">2027</div><div class="stat-label mono">Grad. (Exp.)</div></div>
           </div>
         </div>
@@ -269,37 +297,255 @@
     </div>
   </section>
 
+  <!-- RESEARCH -->
+  <section id="research">
+    <div class="wrap">
+      <div class="eyebrow mono"><span class="num">Summit</span><span class="rule"></span><span>Final year research</span></div>
+      <h2 class="section-title reveal">Reading Batura Glacier from space.</h2>
+
+      <p class="research-lede reveal"><strong style="color:var(--fg);">Spatiotemporal Analysis of Batura Glacier Surface Velocity and Melt Dynamics using Multi-Source Remote Sensing and Open-Access Data.</strong></p>
+      <p class="research-lede reveal">Batura is a 57 km glacier beside the Karakoram Highway in Hunza. Much of the Karakoram has held stable or surged in recent decades, the so-called Karakoram Anomaly, yet my thesis frames Batura as a retreating glacier. I measure how fast it moves, how much it melts, and what that means for the infrastructure and communities downstream.</p>
+
+      <div class="interest-row reveal">
+        <span class="tag">Glacier dynamics</span>
+        <span class="tag">Debris-covered ice and mass balance</span>
+        <span class="tag">GLOF hazard and early warning</span>
+        <span class="tag">Remote sensing and GIS</span>
+        <span class="tag">Hydrological modeling</span>
+        <span class="tag">Climate resilience</span>
+      </div>
+
+      <div class="research-grid reveal">
+        <div class="r-card">
+          <span class="status mono">Objective 1 · Nearly complete</span>
+          <h3>Surface velocity, 2015 to 2026</h3>
+          <div class="big">85 to 167 m/yr</div>
+          <p>mid-glacier speeds, against 14 to 21 m/yr upstream and 15 to 27 m/yr near the terminus.</p>
+          <p>Built from NASA ITS_LIVE data: 1.59 million measurements along 14 sample points on the glacier trunk. Cross-checked against published velocities (Zhang et al., 2024), with correlations of 0.69 to 0.79 across points.</p>
+        </div>
+        <div class="r-card">
+          <span class="status mono">Objective 2 · Preliminary result</span>
+          <h3>Debris-influenced mass balance, 2016 to 2026</h3>
+          <div class="big">-0.50 m w.e. per year</div>
+          <p>about -5.0 m w.e. cumulative over ten years.</p>
+          <p>Modeled with the COSIPY energy-balance model on a 30 m grid, using debris thickness from Rounce et al. and hourly ERA5-Land forcing. Compared with an observed -0.48 ± 0.08 m w.e. per year (Hugonnet et al., 2021).</p>
+        </div>
+        <div class="r-card">
+          <span class="status mono">Objective 3 · In progress</span>
+          <h3>Drivers and hazard</h3>
+          <p>Linking glacier acceleration and supraglacial lake growth to ERA5 temperature and precipitation trends, then feeding the results into a multi-criteria hazard assessment for Karakoram Highway infrastructure.</p>
+          <p>Supporting workflows track 25 years of snow cover (NDSI) and meltwater lake expansion (NDWI) in Google Earth Engine.</p>
+        </div>
+      </div>
+
+      <div class="callout reveal">
+        <span class="flabel mono">Accepted for presentation · ICSCCG-26</span>
+        <p>International Conference on Spatial Computing and Cloud GIS, Islamabad, 9 to 10 December 2026. <em>"Spatiotemporal Dynamics and Debris-Influenced Mass Balance of Batura Glacier, Karakoram: An Integrated Remote Sensing and Energy-Balance Modeling Approach (2015-2026)."</em></p>
+      </div>
+
+      <div class="interest-row reveal" style="margin-top:24px;">
+        <span class="tag">Google Earth Engine</span>
+        <span class="tag">Python</span>
+        <span class="tag">QGIS</span>
+        <span class="tag">COSIPY</span>
+        <span class="tag">ITS_LIVE</span>
+        <span class="tag">ERA5-Land</span>
+        <span class="tag">Sentinel-1 / 2</span>
+        <span class="tag">Landsat 8 / 9</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="eyebrow mono"><span class="num">Traverse</span><span class="rule"></span><span>Field and project work</span></div>
+      <h2 class="section-title reveal">Projects</h2>
+      <div class="project-list reveal">
+
+        <div class="project">
+          <div class="loc"><span class="place">4 Glaciers, Hunza</span><span class="mono">GEE · ML · GIS</span></div>
+          <div>
+            <h3>GLOF-AI: Multi-Glacier Early Warning and Risk Assessment</h3>
+            <p>An early-warning dashboard monitoring glacial lake outburst flood risk across four Karakoram glaciers (Yeshkuk, Passu, Ghulkin, and Gulmit), combining Sentinel-2 remote sensing, statistical anomaly detection, and machine learning. I designed a scale-invariant hazard index modeled on the Standardized Precipitation Index, found and fixed a bug that triple-counted the same downstream population across three neighboring glaciers, and reported a pooled XGBoost model's honest negative result: an R² of 0.99 that turned out to be a scale artifact, not real skill. Delivered as a self-contained web dashboard with a 5,000-word research paper, as the capstone of the AI Geo Navigators internship.</p>
+            <div class="metrics"><span>SENTINEL-2 · NDWI</span><span>SLMI HAZARD INDEX</span><span>XGBOOST</span><span>WORLDPOP EXPOSURE</span></div>
+            <p style="margin-top:14px; color:var(--ice); font-family:'JetBrains Mono', monospace; font-size:0.78rem;">→ Flagged Gulmit as Critical risk (1.33σ anomaly) while neighboring glaciers read Moderate and Low, so the output is site-specific rather than a uniform regional alert.</p>
+            <a href="https://shafiq-07.github.io/GLOF-AI/" target="_blank" rel="noopener" class="live-badge">View live dashboard</a>
+            <a href="https://github.com/shafiq-07/GLOF-AI" target="_blank" rel="noopener" class="live-badge" style="border-color:var(--slate); color:var(--slate);">View on GitHub</a>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="loc"><span class="place">Swat Region</span><span class="mono">Hydrology · ML</span></div>
+          <div>
+            <h3>Flood Modeling and District-Wise Prediction</h3>
+            <p>As lead researcher since March 2026, I modeled and simulated flood behavior for the Swat region in HEC-RAS to support risk assessment and decisions, then built a district-level flood prediction model in Python, using Google Earth Engine, SRTM DEM, HydroRIVERS, and MSWEP rainfall data with machine learning classification.</p>
+            <div class="metrics"><span>HEC-RAS</span><span>PYTHON / ML</span><span>GEE · SRTM · MSWEP</span></div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="loc"><span class="place">RC Multi-Storey Building</span><span class="mono">Structural · Seismic</span></div>
+          <div>
+            <h3>Structural Design and Nonlinear Seismic Analysis</h3>
+            <p>Modeled, analyzed, and designed a 6-storey commercial building in ETABS, then ran nonlinear seismic analysis on a multi-storey RC building with more than 250 structural elements: plastic and fiber hinges, pushover analysis to trace the capacity curve, and nonlinear time-history analysis against PEER ground motion records to assess actual performance levels instead of relying on linear code-based approximations.</p>
+            <div class="metrics"><span>ETABS</span><span>PUSHOVER</span><span>NLTHA</span><span>PEER GROUND MOTIONS</span></div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="loc"><span class="place">Field Camp</span><span class="mono">Surveying · Leadership</span></div>
+          <div>
+            <h3>15-Day Survey Camp, Group Leader</h3>
+            <p>Led a 15-day field survey camp, with hands-on work across Total Station, GPS, auto level, and theodolite, covering curve design, contouring, road leveling, and general surveying end to end.</p>
+            <div class="metrics"><span>TOTAL STATION · GPS · AUTO LEVEL · THEODOLITE</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLKIT -->
+  <section id="toolkit">
+    <div class="wrap">
+      <div class="eyebrow mono"><span class="num">Equipment</span><span class="rule"></span><span>What I build with</span></div>
+      <h2 class="section-title reveal">Toolkit</h2>
+      <div class="equip-grid reveal">
+        <div class="equip-card">
+          <h3>Glaciology and Remote Sensing</h3>
+          <div class="tag-list">
+            <span class="tag">COSIPY</span>
+            <span class="tag">ITS_LIVE</span>
+            <span class="tag">ERA5-Land</span>
+            <span class="tag">Sentinel-1 / 2</span>
+            <span class="tag">Landsat 8 / 9</span>
+            <span class="tag">NDWI / NDSI</span>
+          </div>
+        </div>
+        <div class="equip-card">
+          <h3>Water and GIS</h3>
+          <div class="tag-list">
+            <span class="tag">Google Earth Engine</span>
+            <span class="tag">HEC-RAS</span>
+            <span class="tag">QGIS</span>
+            <span class="tag">ArcGIS</span>
+          </div>
+        </div>
+        <div class="equip-card">
+          <h3>Programming and ML</h3>
+          <div class="tag-list">
+            <span class="tag">Python (NumPy, Pandas)</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">XGBoost</span>
+            <span class="tag">OpenCV / YOLOv8</span>
+            <span class="tag">MATLAB</span>
+          </div>
+        </div>
+        <div class="equip-card">
+          <h3>Structural</h3>
+          <div class="tag-list">
+            <span class="tag">ETABS (nonlinear)</span>
+            <span class="tag">Pushover / NLTHA</span>
+            <span class="tag">AutoCAD</span>
+            <span class="tag">Civil 3D</span>
+          </div>
+        </div>
+        <div class="equip-card">
+          <h3>Construction and Cost</h3>
+          <div class="tag-list">
+            <span class="tag">Bluebeam Revu</span>
+            <span class="tag">PlanSwift</span>
+            <span class="tag">Excel (BOQ, estimation)</span>
+          </div>
+        </div>
+        <div class="equip-card">
+          <h3>Field and Survey</h3>
+          <div class="tag-list">
+            <span class="tag">Total Station</span>
+            <span class="tag">GPS surveying</span>
+            <span class="tag">Auto level</span>
+            <span class="tag">Theodolite</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECOGNITION -->
+  <section id="recognition">
+    <div class="wrap">
+      <div class="eyebrow mono"><span class="num">Waypoints</span><span class="rule"></span><span>Recognition and training</span></div>
+      <h2 class="section-title reveal">Awards and Certifications</h2>
+      <div class="equip-grid reveal">
+        <div class="equip-card">
+          <h3>Awards and Honors</h3>
+          <div class="tag-list">
+            <span class="tag">Prime Minister's Laptop Award, 2026</span>
+            <span class="tag">NUTECH Merit Scholarship, 5 consecutive semesters</span>
+            <span class="tag">Amal Career-Prep Fellowship, graduated with Honors</span>
+            <span class="tag">Paper accepted, ICSCCG-26</span>
+          </div>
+        </div>
+        <div class="equip-card">
+          <h3>Conferences</h3>
+          <div class="tag-list">
+            <span class="tag">ICSCCG-26, accepted paper, Islamabad</span>
+            <span class="tag">YAECON 2026, delegate, Islamabad</span>
+          </div>
+        </div>
+        <div class="equip-card">
+          <h3>Courses</h3>
+          <div class="tag-list">
+            <span class="tag">HEC-RAS Modeling Tool</span>
+            <span class="tag">Disaster Preparedness Techniques</span>
+            <span class="tag">Building and Scaling ML Pipelines</span>
+            <span class="tag">AI for Data Analysis</span>
+            <span class="tag">Excel for Data Analysis</span>
+            <span class="tag">Foundation of Project Management</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature-card reveal" style="margin-top:28px; border-color:var(--ice);">
+        <div class="flabel mono">TAYAR Training of Trainers · 3 Days</div>
+        <p style="color:var(--slate); margin-bottom:0;">Completed the TAYAR (Training Adolescents and Youth for Action and Resilience) Training of Trainers, based on Pakistan's National Standardized Disaster Risk Reduction Manual for Volunteers, organized by the Prime Minister's Youth Programme, NDMA, UNICEF, and SOL Foundation. I am now a recognized TAYAR Trainer and a <strong style="color:var(--fg);">professional National Volunteers Corps (NVC) member</strong>, and have since trained 50 university students and 100 school students in disaster risk reduction.</p>
+      </div>
+
+      <div class="feature-card reveal" style="margin-top:20px; border-color:var(--ice);">
+        <div class="flabel mono">CSR Forum Pakistan · Community Service Learning Program</div>
+        <p style="color:var(--slate); margin-bottom:0;">Completed 20 Community Service Credit Hours (1 to 31 August 2026), working on <strong style="color:var(--fg);">ClimaTea</strong>, a digital climate awareness initiative run on LinkedIn and Instagram, and conducting a live webinar for more than 50 attendees.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
   <section id="journey">
     <div class="wrap">
-      <div class="eyebrow mono"><span class="num">Ascent</span><span class="rule"></span><span>The route so far</span></div>
+      <div class="eyebrow mono"><span class="num">Ascent</span><span class="rule"></span><span>Education and experience</span></div>
       <h2 class="section-title reveal">Journey</h2>
       <div class="timeline">
         <div class="tl-item reveal">
-          <div class="tl-mark mono">Primary Schooling</div>
+          <div class="tl-mark mono">Primary schooling</div>
           <h3>Chipurson Valley, Hunza</h3>
-          <p>Primary schooling in my hometown, Chipurson Valley — the same glacier-fed valley that still anchors most of my project work.</p>
+          <p>Primary schooling in my hometown, the same glacier-fed valley that still anchors most of my project work.</p>
         </div>
         <div class="tl-item reveal">
-          <div class="tl-mark mono">Secondary &amp; College</div>
-          <h3>Hunza Valley</h3>
-          <p>Secondary schooling and college in Hunza Valley.</p>
+          <div class="tl-mark mono">Secondary and college · HSSC 2022</div>
+          <h3>Karimabad and Aliabad, Hunza</h3>
+          <p>Govt Boys Model High School, Karimabad, then Govt Boys Degree College, Aliabad, where I completed my HSSC in 2022.</p>
         </div>
         <div class="tl-item reveal">
-          <div class="tl-mark mono">Extracurricular — 12 Years</div>
-          <h3>Scouting</h3>
-          <p>Twelve years of volunteerism and social work through scouting — an extracurricular thread running alongside school, college, and university, building the leadership and discipline that still shapes how I lead teams and projects today.</p>
+          <div class="tl-mark mono">Sept 2023 to present</div>
+          <h3>BS Civil Engineering, NUTECH Islamabad</h3>
+          <p>Seventh semester with a 3.82/4.00 CGPA and a merit scholarship for five consecutive semesters. Coursework spans structural analysis and design, hydrology and hydraulics, geo informatics, foundation engineering, and construction engineering, with a final year thesis on Batura Glacier. Expected graduation: June 2027.</p>
         </div>
         <div class="tl-item reveal">
-          <div class="tl-mark mono">Sept 2023 →</div>
-          <h3>Civil Engineering, NUTECH Islamabad</h3>
-          <p>Started the BSc Civil Engineering program; now in seventh semester with a 3.82/4.00 CGPA.</p>
-        </div>
-        <div class="tl-item reveal">
-          <div class="tl-mark mono">3-Month Program</div>
-          <h3>Amal Academy Fellowship</h3>
-          <p>Selected through a rigorous selection process for the Amal Academy Fellowship, a competitive professional-development program built around leadership and community impact.</p>
+          <div class="tl-mark mono">15 Apr to 15 Jul 2026</div>
+          <h3>Amal Academy Career-Prep Fellowship</h3>
+          <p>Selected through a rigorous process and graduated with Honors from Batch 372, a three-month fellowship supported by Stanford University, PepsiCo, and Acumen. I completed 22 courses and 12 project works, and worked with a team of 8 fellows to design and deliver a self-defense and empowerment program for 20 underprivileged students in Islamabad.</p>
           <div class="feature-card">
-            <div class="flabel mono">Skills Learned at Amal</div>
+            <div class="flabel mono">Skills built at Amal</div>
             <div class="tag-list">
               <span class="tag">Communication</span>
               <span class="tag">Leadership</span>
@@ -312,238 +558,70 @@
               <span class="tag">Self-Awareness</span>
               <span class="tag">Storytelling</span>
               <span class="tag">Difficult Conversations</span>
-              <span class="tag">Positivity</span>
               <span class="tag">Professional Writing</span>
-              <span class="tag">Freelancing</span>
               <span class="tag">Applying Abroad</span>
             </div>
             <p style="color:var(--slate); margin:16px 0 0; font-family:'Fraunces', serif; font-style:italic; font-size:1.02rem;">"Amal taught me communication, leadership, teamwork, problem solving, time management, resilience, networking, storytelling, and the courage to act."</p>
           </div>
         </div>
         <div class="tl-item reveal">
-          <div class="tl-mark mono">Ongoing</div>
-          <h3>ASWED &amp; GB Council</h3>
-          <p>Education Lead, Central Region, with ASWED — guiding scholarship programs, educational initiatives, and NGO collaboration; also Education Team Lead with GB Council for students from Gilgit-Baltistan.</p>
-        </div>
-        <div class="tl-item reveal">
-          <div class="tl-mark mono">Response &amp; Coordination</div>
-          <h3>Chipurson Seismic Response</h3>
-          <p>Documented and coordinated the community response to prolonged seismic activity at home — damage assessment, winterization needs, and coordination with NGOs, donors, and the Geological Survey of Pakistan.</p>
-        </div>
-        <div class="tl-item reveal">
-          <div class="tl-mark mono">2 Months — Summer 2026</div>
-          <h3>AI Geo Navigators — Future Leadership Internship</h3>
-          <p>A 2-month remote-sensing and geospatial-AI internship, structured as a sequence of tasks building toward one final integrated product.</p>
+          <div class="tl-mark mono">9 Jul to 10 Sep 2026 · Remote</div>
+          <h3>AI Geo Navigators, Future Leadership Internship</h3>
+          <p>A two-month geospatial and machine learning internship, built as a sequence of tasks that ended in one integrated product.</p>
           <div class="feature-card">
-            <div class="flabel mono">Task 1 — Yeshkuk Glacier GLOF Dashboard</div>
-            <p style="color:var(--slate); margin-bottom:0;">Interactive Google Earth Engine app tracking meltwater/lake extent at Yeshkuk Glacier using Sentinel-2 NDWI (2019–2026), with a before/after comparison slider.</p>
-          </div>
-          <div class="feature-card">
-            <div class="flabel mono">Task 2 — Hazard Mapping for Hunza District</div>
-            <p style="color:var(--slate); margin-bottom:0;">Two-hazard GIS mapping: GLOF/flood extent for the 2022 Hassanabad event (Landsat-8 MNDWI) with population/infrastructure exposure statistics, plus a weighted-overlay landslide susceptibility map.</p>
-          </div>
-          <div class="feature-card">
-            <div class="flabel mono">Task 3 — Land Use / Land Cover Classification</div>
-            <p style="color:var(--slate); margin-bottom:0;">Random Forest supervised classification (water, forest, cropland, urban, barren, grassland) for Chipurson Valley and Skardu District, using Sentinel-2 + ESA WorldCover training labels, with accuracy/kappa validation.</p>
-          </div>
-          <div class="feature-card">
-            <div class="flabel mono">Task 5 — XGBoost Time-Series Forecasting</div>
-            <p style="color:var(--slate); margin-bottom:0;">Forecasts Yeshkuk Glacier's monthly meltwater extent from the NDWI time series — honestly evaluated at R²=0.64, MAPE=7.3%, with feature-importance analysis.</p>
-          </div>
-          <div class="feature-card" style="border-color:var(--ice);">
-            <div class="flabel mono">Capstone — GLOF-AI</div>
-            <p style="color:var(--slate); margin-bottom:0;">All four tasks integrated into one product — the four-glacier early-warning system featured below in Projects.</p>
+            <ul style="margin:0 0 0 18px; color:var(--slate);">
+              <li>Yeshkuk Glacier GLOF dashboard in Google Earth Engine, tracking meltwater and lake extent with Sentinel-2 NDWI (2019 to 2026) and a before and after slider</li>
+              <li>Two-hazard mapping for Hunza District: the 2022 Hassanabad flood extent (Landsat-8 MNDWI) with exposure statistics, plus a weighted-overlay landslide susceptibility map</li>
+              <li>Random Forest land cover classification for Chipurson Valley and Skardu, validated with accuracy and kappa</li>
+              <li>XGBoost forecast of Yeshkuk meltwater extent, honestly evaluated at R² 0.64 and MAPE 7.3%</li>
+              <li>Capstone: GLOF-AI, which integrates all of the above (see Projects)</li>
+            </ul>
           </div>
         </div>
         <div class="tl-item reveal">
-          <div class="tl-mark mono">13 Jul – 7 Sep 2026</div>
-          <h3>Internship, Frontier Works Organization (FWO)</h3>
-          <p>Completed the FWO Internship Program 2026 at Headquarters, Rawalpindi, rotating through the Plans Directorate (13 July to 3 August) and HQ 492 EG, Margallah Enclave (4 August to 7 September), gaining both office and field experience. In the office, I learned about contracts, bidding, BOQs, and concurrence cases, along with the groundwork that goes into a project before it even breaks ground. In the field, I saw that work in action: underpasses, road bridges, subways, and the coordination it takes to run a project end to end.</p>
+          <div class="tl-mark mono">13 Jul to 7 Sep 2026</div>
+          <h3>Intern, Frontier Works Organization (FWO)</h3>
+          <p>Completed the FWO Internship Program 2026 at Headquarters, Rawalpindi, rotating through the Plans Directorate and HQ 492 EG, Margallah Enclave. In the office I worked on contracts, bidding, BOQs, and concurrence cases, and saw the groundwork a project needs before it breaks ground. In the field I observed underpasses, road bridges, and subways under construction, and how drainage and water management shape that work.</p>
         </div>
         <div class="tl-item reveal">
-          <div class="tl-mark mono">Ahead — 2027 →</div>
-          <h3>Graduate Studies</h3>
-          <p>Aiming for an MS/PhD in climate change, disaster management, or structural / water resources engineering — building toward resilient infrastructure for hazard-prone mountain regions.</p>
+          <div class="tl-mark mono">Ahead · 2027</div>
+          <h3>Master's studies</h3>
+          <p>Applying for Master's programs starting in 2027, with the aim of building a research career in glacier hydrology and climate hazards for mountain regions like my own.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="toolkit">
-    <div class="wrap">
-      <div class="eyebrow mono"><span class="num">Equipment</span><span class="rule"></span><span>What I build with</span></div>
-      <h2 class="section-title reveal">Toolkit</h2>
-      <div class="equip-grid reveal">
-        <div class="equip-card">
-          <h3>AI &amp; Programming</h3>
-          <div class="tag-list">
-            <span class="tag">Python (NumPy/Pandas)</span>
-            <span class="tag">Scikit-learn</span>
-            <span class="tag">OpenCV / YOLOv8</span>
-            <span class="tag">MATLAB</span>
-            <span class="tag">VS Code · Colab</span>
-          </div>
-        </div>
-        <div class="equip-card">
-          <h3>Structural</h3>
-          <div class="tag-list">
-            <span class="tag">ETABS (nonlinear)</span>
-            <span class="tag">Pushover / NLTHA</span>
-            <span class="tag">AutoCAD</span>
-            <span class="tag">Civil 3D</span>
-            <span class="tag">Abaqus (basic)</span>
-          </div>
-        </div>
-        <div class="equip-card">
-          <h3>Water &amp; GIS</h3>
-          <div class="tag-list">
-            <span class="tag">HEC-RAS</span>
-            <span class="tag">Google Earth Engine</span>
-            <span class="tag">QGIS / ArcGIS</span>
-            <span class="tag">NDWI / Remote Sensing</span>
-          </div>
-        </div>
-        <div class="equip-card">
-          <h3>Construction &amp; Cost</h3>
-          <div class="tag-list">
-            <span class="tag">Bluebeam Revu</span>
-            <span class="tag">PlanSwift</span>
-            <span class="tag">Excel — BOQ / Estimation</span>
-          </div>
-        </div>
-        <div class="equip-card">
-          <h3>Transportation</h3>
-          <div class="tag-list">
-            <span class="tag">Synchro</span>
-            <span class="tag">HCM Methodology</span>
-            <span class="tag">LOS / Delay Analysis</span>
-          </div>
-        </div>
-        <div class="equip-card">
-          <h3>Field &amp; Survey</h3>
-          <div class="tag-list">
-            <span class="tag">Total Station</span>
-            <span class="tag">GPS Surveying</span>
-            <span class="tag">Group Leadership</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <div class="wrap">
-      <div class="eyebrow mono"><span class="num">Traverse</span><span class="rule"></span><span>Field &amp; project work</span></div>
-      <h2 class="section-title reveal">Projects</h2>
-      <div class="project-list reveal">
-
-        <div class="project">
-          <div class="loc"><span class="place">4 Glaciers, Hunza</span><span class="mono">GEE · ML · GIS</span></div>
-          <div>
-            <h3>GLOF-AI — Multi-Glacier Early Warning &amp; Risk Assessment System</h3>
-            <p>An AI-integrated early-warning dashboard monitoring glacial lake outburst flood (GLOF) risk across four Karakoram glaciers — Yeshkuk, Passu, Ghulkin, and Gulmit — combining Sentinel-2 remote sensing, statistical anomaly detection, and machine learning. Designed a scale-invariant hazard index (modeled on the Standardized Precipitation Index), caught and fixed a population-exposure double-counting bug across geographically clustered glaciers, and transparently reported a pooled XGBoost model's honest negative result — an initially strong R²=0.99 turned out to be a scale artifact, not real skill. Delivered as a self-contained web dashboard with live risk scoring, backed by a 5,000-word research paper. Capstone project for the Future Leadership Internship Program, AI Geo Navigators.</p>
-            <div class="metrics"><span>SENTINEL-2 · NDWI</span><span>SLMI HAZARD INDEX</span><span>XGBOOST</span><span>WORLDPOP EXPOSURE</span></div>
-            <p style="margin-top:14px; color:var(--ice); font-family:'JetBrains Mono', monospace; font-size:0.78rem;">→ Correctly flagged Gulmit as Critical risk (1.33σ anomaly) while neighboring glaciers read Moderate and Low — real site-specific analysis, not a uniform regional alert.</p>
-            <a href="https://shafiq-07.github.io/GLOF-AI/" target="_blank" rel="noopener" class="live-badge">View live dashboard</a>
-            <a href="https://github.com/shafiq-07/GLOF-AI" target="_blank" rel="noopener" class="live-badge" style="border-color:var(--slate); color:var(--slate);">View on GitHub</a>
-          </div>
-        </div>
-
-        <div class="project">
-          <div class="loc"><span class="place">RC Multi-Storey Building</span><span class="mono">Structural · Seismic</span></div>
-          <div>
-            <h3>Nonlinear Seismic Performance Analysis</h3>
-            <p>Full nonlinear seismic analysis in ETABS: modeled plastic and fiber hinges, ran pushover analysis to trace the building's capacity curve, then nonlinear time-history analysis against PEER ground motion records to assess real performance levels rather than relying on linear code-based approximations.</p>
-            <div class="metrics"><span>ETABS</span><span>PUSHOVER</span><span>NLTHA</span><span>PEER GROUND MOTIONS</span></div>
-          </div>
-        </div>
-
-        <div class="project">
-          <div class="loc"><span class="place">Swat Region</span><span class="mono">Hydrology · ML</span></div>
-          <div>
-            <h3>Flood Modeling, Simulation &amp; District-Wise Risk Mapping</h3>
-            <p>Modeled and simulated flood behavior and risk mapping for the Swat region using HEC-RAS, then built a district-wise flood prediction model in Python — layering in Google Earth Engine, SRTM DEM, HydroRIVERS, and MSWEP rainfall data with ML classification for susceptibility mapping.</p>
-            <div class="metrics"><span>HEC-RAS</span><span>PYTHON / ML</span><span>GEE · SRTM · MSWEP</span></div>
-          </div>
-        </div>
-
-
-        <div class="project">
-          <div class="loc"><span class="place">Field Camp</span><span class="mono">Surveying · Leadership</span></div>
-          <div>
-            <h3>15-Day Survey Camp — Group Leader</h3>
-            <p>Led a 15-day field survey camp as Group Leader, with hands-on experience across Total Station, GPS, auto level, and theodolite, covering curve design, contouring, road leveling, and general surveying end to end.</p>
-            <div class="metrics"><span>TOTAL STATION · GPS · AUTO LEVEL · THEODOLITE</span></div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
+  <!-- COMMUNITY -->
   <section id="community">
     <div class="wrap">
       <div class="eyebrow mono"><span class="num">Basecamp Support</span><span class="rule"></span><span>Beyond the classroom</span></div>
-      <h2 class="section-title reveal">Community &amp; Leadership</h2>
+      <h2 class="section-title reveal">Community and Leadership</h2>
       <div class="community-grid reveal">
         <div class="comm-card">
-          <h3>ASWED — Education Lead, Central Region</h3>
-          <p>Association for Social Welfare and Education Development — leading educational initiatives, a scholarship guidance program, student coordination, and NGO collaboration across the Central Region.</p>
+          <h3>ASWED, Education Lead, Central Region</h3>
+          <p>Since 2024, leading educational and social welfare initiatives for Chipurson Valley students with the Association for Social Welfare and Education Development: more than 20 learning sessions, scholarship awareness, fundraising, and NGO collaboration.</p>
         </div>
         <div class="comm-card">
-          <h3>GB Council — Education Team Lead</h3>
-          <p>Organizing educational and community activities for students from Gilgit-Baltistan.</p>
+          <h3>GB Council NUTECH, Education Team Lead</h3>
+          <p>Organizing educational and community activities for students from Gilgit-Baltistan (2025 to 2027).</p>
         </div>
         <div class="comm-card">
           <h3>Chipurson Seismic Response</h3>
-          <p>Documented and coordinated the community response to prolonged seismic activity in Chipurson Valley — damage assessment, winterization and shelter needs, and coordination with NGOs, donors, and the Geological Survey of Pakistan.</p>
+          <p>Since August 2025, documenting and coordinating the community response to prolonged seismic activity at home: damage assessment, winterization and shelter needs, and coordination with NGOs, donors, and the Geological Survey of Pakistan.</p>
         </div>
         <div class="comm-card">
-          <h3>Amal Academy — Defend &amp; Rise</h3>
-          <p>Led a seven-member team delivering a self-defense and empowerment program for teenage domestic workers in Islamabad, as the Fellowship's Mega Project.</p>
+          <h3>TAYAR Trainer and NVC Member</h3>
+          <p>Delivering disaster risk reduction sessions to university and school students as a trained TAYAR trainer and National Volunteers Corps member.</p>
         </div>
-      </div>
-    </div>
-  </section>
-  <section id="recognition">
-    <div class="wrap">
-      <div class="eyebrow mono"><span class="num">Waypoints</span><span class="rule"></span><span>Recognition &amp; training</span></div>
-      <h2 class="section-title reveal">Awards &amp; Certifications</h2>
-      <div class="equip-grid reveal">
-        <div class="equip-card">
-          <h3>Awards</h3>
-          <div class="tag-list">
-            <span class="tag">PM Laptop Award — Govt. of Pakistan, 2026</span>
-            <span class="tag">NUTECH Merit Scholarship — 5 semesters</span>
-          </div>
+        <div class="comm-card">
+          <h3>Village Emergency Response Team</h3>
+          <p>While preparing for university in 2022 and 2023, I volunteered with my village's emergency response team and taught Mathematics at a government community middle school in my home village.</p>
         </div>
-        <div class="equip-card">
-          <h3>Internships</h3>
-          <div class="tag-list">
-            <span class="tag">FWO HQ, Rawalpindi — Completed</span>
-            <span class="tag">AI Geo Navigators — Completed</span>
-          </div>
+        <div class="comm-card">
+          <h3>Scouting</h3>
+          <p>More than a decade of volunteerism and social work with the Ismaili Boy Scouts Group in Hunza, earning the First Aid, Itihad, Tanzeem, and Yaqeen badges.</p>
         </div>
-        <div class="equip-card">
-          <h3>Online Courses</h3>
-          <div class="tag-list">
-            <span class="tag">Disaster Preparedness Techniques</span>
-            <span class="tag">HEC-RAS Modeling Tool</span>
-            <span class="tag">Excel for Data Analysis</span>
-            <span class="tag">AI for Data Analysis</span>
-            <span class="tag">Building &amp; Scaling ML Pipelines</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="feature-card reveal" style="margin-top:28px; border-color:var(--ice);">
-        <div class="flabel mono">TAYAR Training of Trainers — 3 Days</div>
-        <p style="color:var(--slate); margin-bottom:0;">Completed the TAYAR (Training Adolescents and Youth for Action and Resilience) Training of Trainers, based on Pakistan's National Standardized Disaster Risk Reduction Manual for Volunteers — organized by Prime Minister's Youth Programme, NDMA, UNICEF, and SOL Foundation. Now a recognized TAYAR Trainer and <strong style="color:var(--fg);">professional National Volunteers Corps (NVC) member</strong>.</p>
-      </div>
-
-      <div class="feature-card reveal" style="margin-top:20px; border-color:var(--ice);">
-        <div class="flabel mono">CSR Forum Pakistan — Community Service Learning Program</div>
-        <p style="color:var(--slate); margin-bottom:0;">Completed 20 Community Service Credit Hours (1–31 August 2026), working on <strong style="color:var(--fg);">ClimaTea</strong> — a digital climate awareness initiative run on LinkedIn and Instagram — and conducting a live webinar for 50+ attendees.</p>
       </div>
     </div>
   </section>
@@ -556,10 +634,11 @@
   </svg>
   <div class="wrap">
     <div class="eyebrow mono"><span class="num">Rendezvous</span><span class="rule"></span><span>Get in touch</span></div>
-    <h2>Let's build something that holds up.</h2>
-    <p style="max-width:52ch; color:var(--slate);">Open to conversations on resilient infrastructure, hazard mapping, and AI-augmented mountain-region engineering — or just to connect.</p>
+    <h2>Let's talk research.</h2>
+    <p style="max-width:56ch; color:var(--slate);">I'm applying to Master's programs starting in 2027, and I'm glad to hear from supervisors and research groups working on glaciers, hydrology, remote sensing, and climate hazards.</p>
     <div class="btn-row" style="margin-top:20px;">
       <a href="Shafiq_Ur_Rehman_Resume.pdf" target="_blank" class="btn primary" style="border-color:var(--fg);">Download CV</a>
+      <a href="mailto:shafeeqsadiquee023@gmail.com" class="btn ghost">Email me</a>
     </div>
     <div class="contact-row">
       <div class="contact-item">
@@ -576,7 +655,7 @@
       </div>
     </div>
     <div class="fine">
-      <span>Shafiq Ur Rehman — Civil Engineering, NUTECH Islamabad</span>
+      <span>Shafiq Ur Rehman · Civil Engineering, NUTECH Islamabad</span>
       <span>Chipurson Valley, Hunza → Islamabad</span>
     </div>
   </div>
